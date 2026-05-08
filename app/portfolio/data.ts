@@ -69,7 +69,7 @@ export const projects: Project[] = [
     type: "Headless CMS",
     description: "Production-ready headless WordPress frontend with Next.js 16, TypeScript, and Tailwind CSS v4. Features table of contents with scroll tracking, reading progress bar, image optimization, and mobile-first design.",
     tech: ["Next.js 16", "TypeScript", "Tailwind CSS", "WordPress REST API"],
-    link: "https://buku-nota-mauve.vercel.app/"
+    link: "https://buku-nota-psi.vercel.app/"
   },
   {
     name: "Discord Bots Platform",
